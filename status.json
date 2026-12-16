@@ -1,13 +1,18 @@
 {
-  "status": "alert",
+  "status": "safe",
   "region": "Одеська область",
-  "updated_at": "2026-12-15T12:15:45.250549+00:00",
-  "alert_started_at": "2026-12-14T14:54:11.041863+00:00",
+  "updated_at": "2026-12-16T05:57:30.719390+00:00",
+  "alert_started_at": null,
   "history": [
+    {
+      "type": "end",
+      "time": "2026-12-16T05:57:30.719390+00:00",
+      "duration_minutes": 2343
+    },
     {
       "type": "alert",
       "time": "2026-12-14T14:54:11.041863+00:00",
-      "duration_minutes": null
+      "duration_minutes": 2343
     },
     {
       "type": "end",
@@ -498,17 +503,12 @@
       "type": "alert",
       "time": "2026-10-11T21:27:04.082000+00:00",
       "duration_minutes": 197
-    },
-    {
-      "type": "end",
-      "time": "2026-10-10T22:00:18.080797+00:00",
-      "duration_minutes": 325
     }
   ],
   "stats": {
-    "alerts": 49,
-    "total_minutes": 27701,
-    "average_minutes": 565,
+    "alerts": 50,
+    "total_minutes": 30044,
+    "average_minutes": 601,
     "today_alerts": 0,
     "today_minutes": 0
   },
