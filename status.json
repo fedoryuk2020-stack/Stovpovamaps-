@@ -1,7 +1,7 @@
 {
   "status": "alert",
   "region": "Одеська область",
-  "updated_at": "2026-12-27T23:46:37.682318+00:00",
+  "updated_at": "2026-12-28T03:22:03.548323+00:00",
   "alert_started_at": "2026-12-27T22:47:09.101682+00:00",
   "history": [
     {
@@ -509,8 +509,8 @@
     "alerts": 49,
     "total_minutes": 30249,
     "average_minutes": 617,
-    "today_alerts": 1,
-    "today_minutes": 821
+    "today_alerts": 0,
+    "today_minutes": 0
   },
   "source": "NEPTUN"
 }
